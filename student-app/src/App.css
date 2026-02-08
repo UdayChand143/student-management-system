@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* GRADIENT BACKGROUND */
+.main-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  padding-bottom: 40px;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  padding: 30px 10px 10px;
+  color: white;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: 1px;
+}
+
+/* CONTAINER */
+.app-container {
+  width: 95%;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* NAVBAR */
+.nav {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.nav a {
+  text-decoration: none;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  padding: 10px 16px;
+  margin: 6px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  background: white;
+  color: #c33764;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  margin-top: 20px;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+/* BUTTON */
+button {
+  background: #c33764;
+  border: none;
+  padding: 12px 20px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1d2671;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #c33764;
+  color: white;
+}
+
+td, th {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* MESSAGES */
+.success { color: green; }
+.error { color: red; }
